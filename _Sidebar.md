@@ -35,10 +35,10 @@
 ### [10-Teste de Performance 09](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-09)
    [10.1-Bibliotecas utilizadas](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/DSGTools-Provedor-de-Algoritmos#Bibliotecas-utilizadas)  
 
-## Apêndices
-[Pygame](https://www.pygame.org/docs/index.html)
-[psutil](https://psutil.readthedocs.io/en/latest/index.html)
-[Changelogs](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Changelogs)
+## Links
+[Pygame](https://www.pygame.org/docs/index.html)  
+[psutil](https://psutil.readthedocs.io/en/latest/index.html)  
+[Changelogs](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Changelogs)  
 
 ## Licença
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licença Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />Esta obra está licenciada como uma Licença <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Atribuição-NãoComercial-Compartilha Igual 4.0 Internacional</a>.
