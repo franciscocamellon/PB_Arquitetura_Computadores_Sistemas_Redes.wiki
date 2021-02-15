@@ -1,7 +1,8 @@
-![infnet logo](https://raw.githubusercontent.com/wiki/dsgoficial/DsgTools/gifs/changelog/reclassification_toolbox.gif)
-INSTITUTO INFNET
-ESCOLA SUPERIOR DA TECNOLOGIA DA INFORMAÇÃO
-CURSO DE ENGENHARIA DE SOFTWARES
+![infnet logo](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/images/infnet.png)
+
+# INSTITUTO INFNET
+## ESCOLA SUPERIOR DA TECNOLOGIA DA INFORMAÇÃO
+### CURSO DE ENGENHARIA DE SOFTWARES
 
 Francisco Alves Camello Neto
 
