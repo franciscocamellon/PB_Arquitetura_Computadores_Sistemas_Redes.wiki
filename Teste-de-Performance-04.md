@@ -11,3 +11,6 @@ Pygame é um conjunto de módulos Python projetados para escrever videogames. Is
 Mais informações sobre esta biblioteca pode ser encontrada em sua [documentação](https://www.pygame.org/docs/index.html).
 
 ## Apresentando informações sobre diretórios e arquivos
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/gifs/tp04/memoria.gif)
+
+[Código](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/tree/master/TP04/src)

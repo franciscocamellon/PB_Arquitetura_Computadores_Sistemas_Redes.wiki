@@ -11,5 +11,16 @@ Pygame é um conjunto de módulos Python projetados para escrever videogames. Is
 Mais informações sobre esta biblioteca pode ser encontrada em sua [documentação](https://www.pygame.org/docs/index.html).
 
 ## Utilizando o módulo ‘sched’
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/gifs/tp05/memoria.gif)
+
+[Código](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/tree/master/tp05/src)
+
 ## Medindo o tempo total por chamada
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/gifs/tp05/memoria.gif)
+
+[Código](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/tree/master/tp05/src)
+
 ## Comparação entre os tempos obtidos
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/gifs/tp05/memoria.gif)
+
+[Código](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/tree/master/tp05/src)
