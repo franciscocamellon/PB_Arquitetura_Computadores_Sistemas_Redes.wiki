@@ -24,5 +24,5 @@ Mais informações sobre esta biblioteca pode ser encontrada em sua [documentaç
 [Código](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/tree/master/TP02/src)
 
 ## Informação do IP da máquina
-![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/gifs/tp02/memoria.gif)
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/gifs/tp02/ip.gif)
 [Código](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/tree/master/TP02/src)
