@@ -28,6 +28,7 @@ Mais informações sobre esta biblioteca pode ser encontrada em sua [documentaç
 
 ## Informação do IP da máquina
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/gifs/tp02/ip.png)
+
 _por questões de segurança parte dos IP's foram mascaradas_
 
 [Código](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/tree/master/TP02/src)
