@@ -14,5 +14,3 @@ Projeto de Bloco - Arquitetura de Computadores, Sistemas Operacionais e Redes
 
 Profº. Alcione Santos Dolavale
 
-Brasília
-28 de outubro de 2020
