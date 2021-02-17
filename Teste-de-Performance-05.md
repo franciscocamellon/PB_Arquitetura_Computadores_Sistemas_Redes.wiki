@@ -13,12 +13,12 @@ Mais informações sobre esta biblioteca pode ser encontrada em sua [documentaç
 ## Utilizando o módulo ‘sched’
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/gifs/tp05/sched.gif)
 
-[Código](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/tree/master/tp05/src)
+[Código](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/blob/484eed0dc0b8ec8b8e1f82174ae61b4a6bb38c18/TP05/src/system.py#L143)
 
 ## Medindo o tempo total por chamada
-![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/gifs/tp05/memoria.gif)
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/gifs/tp05/sched.gif)
 
-[Código](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/tree/master/tp05/src)
+[Código](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/blob/484eed0dc0b8ec8b8e1f82174ae61b4a6bb38c18/TP05/src/system.py#L143)
 
 ## Comparação entre os tempos obtidos
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/gifs/tp05/memoria.gif)
