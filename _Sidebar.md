@@ -18,7 +18,7 @@
    [4.8-Número núcleos e threads](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Ferramentas-de-Banco-de-Dados#Número-núcleos-e-threads)
 ### [5-Teste de Performance 04](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-04)
    [5.1-Bibliotecas utilizadas](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Ferramentas-de-Camadas#Bibliotecas-utilizadas)  
-   [5.2-Informações sobre diretórios e arquivos](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Ferramentas-de-Camadas#Informações-sobre-diretórios-e-arquivos)  
+   [5.2-Informações sobre diretórios e arquivos](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Ferramentas-de-Camadas#informacoes-sobre-diretorios-e-arquivos)  
 ### [6-Teste de Performance 05](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-05)
    [6.1-Bibliotecas utilizadas](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/DSGTools-Provedor-de-Algoritmos#Bibliotecas-utilizadas)  
    [6.2-Utilizando o módulo sched](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/DSGTools-Provedor-de-Algoritmos#Utilizando-o-módulo-sched)  
