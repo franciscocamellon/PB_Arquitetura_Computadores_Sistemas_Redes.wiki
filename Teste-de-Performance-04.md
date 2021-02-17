@@ -14,3 +14,8 @@ Mais informações sobre esta biblioteca pode ser encontrada em sua [documentaç
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/gifs/tp04/info.png)
 
 [Código](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/blob/64beecfa9a1da5f345369ae284d0733ee69b7dc9/TP04/src/system.py#L93)
+
+## Apresentando informações sobre processos
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/gifs/tp04/pid.gif)
+
+[Código](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/blob/64beecfa9a1da5f345369ae284d0733ee69b7dc9/TP04/src/system.py#L93)
