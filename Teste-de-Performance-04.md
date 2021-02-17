@@ -13,4 +13,4 @@ Mais informações sobre esta biblioteca pode ser encontrada em sua [documentaç
 ## Apresentando informações sobre diretórios e arquivos
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/gifs/tp04/info.png)
 
-[Código](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/blob/b2b87853f6f53714b9b077d356cea292da5a6f26/TP04/src/system.py#L93)
+[Código](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/blob/64beecfa9a1da5f345369ae284d0733ee69b7dc9/TP04/src/system.py#L93)
