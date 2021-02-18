@@ -8,7 +8,10 @@ Mais informações sobre esta biblioteca pode ser encontrada em sua [documentaç
 
 ### pygame
 Pygame é um conjunto de módulos Python projetados para escrever videogames. Isso permite que se crie jogos completos e programas multimídia na linguagem python. Foi utilizada foi utilizada nesta aplicação para exibição das informações recuperadas do sistema.
-Mais informações sobre esta biblioteca pode ser encontrada em sua [documentação](https://www.pygame.org/docs/index.html).
+Mais informações sobre esta biblioteca pode ser encontrada em sua [documentação](https://docs.python.org/pt-br/3/library/sched.html).
+
+### sched
+O módulo sched define uma classe que implementa um planejador de evento de propósito genérico. Foi utilizada aqui para agendar a chamada de métodos e medir o tempo de execução dos mesmos. Mais informações sobre esta biblioteca pode ser encontrada em sua [documentação](https://www.pygame.org/docs/index.html).
 
 ## Utilizando o módulo ‘sched’
 ![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/gifs/tp05/sched.gif)
