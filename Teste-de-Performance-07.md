@@ -1,0 +1,3 @@
+## Incoming...
+
+![gif de exemplo de funcionamento](https://raw.githubusercontent.com/wiki/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/images/loader.gif)
