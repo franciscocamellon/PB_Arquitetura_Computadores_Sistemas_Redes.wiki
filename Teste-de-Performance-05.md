@@ -1,7 +1,5 @@
-# Entregável deste Teste de Performance
-
 ## Bibliotecas utilizadas
-Para esta etapa do desenvolvimento da aplicação foram utilizadas duas bibliotecas do python, sendo elas psutil e pygame.
+Para esta etapa do desenvolvimento da aplicação foram utilizadas três bibliotecas do python, sendo elas psutil, pygame e sched.
 ### psutil (python system and process utilities)
 É uma biblioteca de plataforma cruzada para recuperar informações sobre os processos em execução e a utilização do sistema (CPU, memória, discos, rede, sensores) em Python. É útil principalmente para monitoramento de sistema, criação de perfil, limitação de recursos de processo e gerenciamento de processos em execução.
 Mais informações sobre esta biblioteca pode ser encontrada em sua [documentação](https://psutil.readthedocs.io/en/latest/index.html).
