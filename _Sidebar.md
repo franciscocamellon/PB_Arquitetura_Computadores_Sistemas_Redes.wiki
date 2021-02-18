@@ -1,6 +1,6 @@
 ## Conteúdo
 ### [1-Home](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki)
-### [2-Introdução](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Introduction)
+### [2-Introdução](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Introducão)
 ### [3-Teste de Performance 02](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-02)
    [3.1-Bibliotecas utilizadas](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-02#bibliotecas-utilizadas)  
    [3.2-Indicação do uso de memória](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-02#indica%C3%A7%C3%A3o-do-uso-de-mem%C3%B3ria)  
