@@ -26,12 +26,18 @@
    [6.4-Comparação entre os tempos obtidos](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-05#compara%C3%A7%C3%A3o-entre-os-tempos-obtidos)  
 
 ### [7-Teste de Performance 06](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-06)
-   [7.1-Bibliotecas utilizadas](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/DSGTools-Provedor-de-Algoritmos#Bibliotecas-utilizadas)  
+   [7.1-Bibliotecas utilizadas](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-06#bibliotecas-utilizadas)  
 
 ### [8-Teste de Performance 07](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-07)
-   [8.1-Bibliotecas utilizadas](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/DSGTools-Provedor-de-Algoritmos#Bibliotecas-utilizadas)  
+   [8.1-Bibliotecas utilizadas](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-07#bibliotecas-utilizadas)  
+   [8.2-Obtendo informações de rede](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-07#bibliotecas-utilizadas)  
+   [8.3-Dados de rede por interface](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-07#bibliotecas-utilizadas)  
+   [8.4-Dados de rede por processos](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-07#bibliotecas-utilizadas)  
 ### [9-Teste de Performance 08](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-08)
-   [9.1-Bibliotecas utilizadas](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/DSGTools-Provedor-de-Algoritmos#Bibliotecas-utilizadas)  
+   [9.1-Bibliotecas utilizadas](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-08#bibliotecas-utilizadas)  
+   [9.2-Programa servidor](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-08#bibliotecas-utilizadas)  
+   [9.3-Programa cliente](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-08#bibliotecas-utilizadas)  
+   [9.4-Obtendo dados do programa servidor](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-08#bibliotecas-utilizadas)  
 ### [10-Teste de Performance 09](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/Teste-de-Performance-09)
    [10.1-Bibliotecas utilizadas](https://github.com/franciscocamellon/PB_Arquitetura_Computadores_Sistemas_Redes/wiki/DSGTools-Provedor-de-Algoritmos#Bibliotecas-utilizadas)  
 
